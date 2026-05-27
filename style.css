@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    background-color: aquamarine;
+    color: red;
+}
+
+.ibox{
+    width: 200px;
+    background-color: beige;
+    color: purple;
+    margin: 5px;
+}
+
+button{
+    background-color: blue ;
+    color: red;
+    margin: 5px;
+    font-size: 20px;
+}
